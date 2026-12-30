@@ -10,7 +10,7 @@ export const company = {
   linkedinUrl: "https://www.linkedin.com/company/papp-mobility",
   facebookUrl: "https://www.facebook.com/pappmobility",
   copyrightYear: 2026,
-  logo: "/images/brand/papp-logo-round.png",
+  logo: "/images/brand/papp-logo-round.webp",
   positioning: {
     en: "Mobility intelligence for cities, operators and partners.",
     da: "Mobilitetsindsigt til byer, operatører og partnere."

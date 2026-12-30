@@ -25,10 +25,10 @@ const projects: Project[] = [
       en: "The project gives Herning a stronger basis for thinking in solutions that use the existing parking capacity better before expanding.",
       da: "Med unik dataindsigt og professionel rådgivning fra Papp Mobility kan man i Herning dykke ned i mønstrene og træffe oplyste beslutninger om, hvordan parkeringen kan optimeres."
     },
-    coverImage: "/images/projects/sensors/sensordata-herning-cover.jpg",
+    coverImage: "/images/projects/sensors/sensordata-herning-cover.webp",
     gallery: [
-      "/images/projects/sensors/sensordata-herning-image1.jpg",
-      "/images/projects/sensors/sensordata-herning-image121.jpg"
+      "/images/projects/sensors/sensordata-herning-image1.webp",
+      "/images/projects/sensors/sensordata-herning-image121.webp"
     ],
     published: true,
     contentStatus: "approved",
@@ -62,10 +62,10 @@ const projects: Project[] = [
       en: "The project supports a longer-term strategy for reducing search traffic and making better use of existing parking areas.",
       da: "Løsningen giver Thisted Kommune et bedre grundlag for at reducere søgetrafik og optimere udnyttelsen af eksisterende parkeringspladser."
     },
-    coverImage: "/images/projects/cameras/kystparkering-thisted-cover.jpg",
+    coverImage: "/images/projects/cameras/kystparkering-thisted-cover.webp",
     gallery: [
-      "/images/projects/cameras/kystparkering-thisted-image1.jpg",
-      "/images/projects/cameras/kystparkering-thisted-image121.jpg"
+      "/images/projects/cameras/kystparkering-thisted-image1.webp",
+      "/images/projects/cameras/kystparkering-thisted-image121.webp"
     ],
     published: true,
     contentStatus: "approved",
@@ -99,10 +99,10 @@ const projects: Project[] = [
       en: "The analysis gives Ishøj a clearer basis for time restrictions, flexible use and better differentiation between user groups.",
       da: "På baggrund af analysen rådgiver Papp Mobility Ishøj Kommune om konkrete tiltag som tidsrestriktioner, fleksibel udnyttelse af pladserne og bedre differentiering mellem brugere."
     },
-    coverImage: "/images/projects/cameras/parkeringsmoenstre-ishoej-cover.jpg",
+    coverImage: "/images/projects/cameras/parkeringsmoenstre-ishoej-cover.webp",
     gallery: [
-      "/images/projects/cameras/parkeringsmoenstre-ishoej-image1.jpg",
-      "/images/projects/cameras/parkeringsmoenstre-ishoej-image121.jpg"
+      "/images/projects/cameras/parkeringsmoenstre-ishoej-image1.webp",
+      "/images/projects/cameras/parkeringsmoenstre-ishoej-image121.webp"
     ],
     published: true,
     contentStatus: "approved",
@@ -136,10 +136,10 @@ const projects: Project[] = [
       en: "The data creates a stronger foundation for improving charging infrastructure and making it easier to use.",
       da: "Data skaber fundamentet for en mere effektiv og brugervenlig ladeinfrastruktur."
     },
-    coverImage: "/images/projects/sensors/ladeindsigter-frederiksberg-cover.jpg",
+    coverImage: "/images/projects/sensors/ladeindsigter-frederiksberg-cover.webp",
     gallery: [
-      "/images/projects/sensors/ladeindsigter-frederiksberg-image1.png",
-      "/images/projects/sensors/ladeindsigter-frederiksberg-image121.jpg"
+      "/images/projects/sensors/ladeindsigter-frederiksberg-image1.webp",
+      "/images/projects/sensors/ladeindsigter-frederiksberg-image121.webp"
     ],
     published: true,
     contentStatus: "approved",
@@ -173,10 +173,10 @@ const projects: Project[] = [
       en: "The project shows how smaller, documented interventions can reduce search traffic and support local trade without heavy construction work.",
       da: "Projektet i Varde er et eksempel på, hvordan mobilitetsdata og intelligent parkering kan skabe konkrete forbedringer i hverdagen uden omfattende anlægsarbejde."
     },
-    coverImage: "/images/projects/sensors/iot-teknologi-varde-cover.jpg",
+    coverImage: "/images/projects/sensors/iot-teknologi-varde-cover.webp",
     gallery: [
-      "/images/projects/sensors/iot-teknologi-varde-image1.jpg",
-      "/images/projects/sensors/iot-teknologi-varde-image121.jpg"
+      "/images/projects/sensors/iot-teknologi-varde-image1.webp",
+      "/images/projects/sensors/iot-teknologi-varde-image121.webp"
     ],
     published: true,
     contentStatus: "approved",
@@ -210,10 +210,10 @@ const projects: Project[] = [
       en: "The insight gives Gentofte a better basis for practical decisions such as signage, time limits and distribution of existing spaces.",
       da: "Indsigten gør det muligt at træffe beslutninger, der er i tråd med virkeligheden, fra tydeligere skiltning til ændrede tidsbegrænsninger og bedre fordeling af eksisterende pladser."
     },
-    coverImage: "/images/projects/sensors/handicap-og-ladepladser-gentofte-cover.jpg",
+    coverImage: "/images/projects/sensors/handicap-og-ladepladser-gentofte-cover.webp",
     gallery: [
-      "/images/projects/sensors/handicap-og-ladepladser-gentofte-image1.jpg",
-      "/images/projects/sensors/handicap-og-ladepladser-gentofte-image121.jpg"
+      "/images/projects/sensors/handicap-og-ladepladser-gentofte-image1.webp",
+      "/images/projects/sensors/handicap-og-ladepladser-gentofte-image121.webp"
     ],
     published: true,
     contentStatus: "approved",
@@ -247,10 +247,10 @@ const projects: Project[] = [
       en: "The city can now work with solutions that match both present and future needs while keeping the centre accessible and functional.",
       da: "Ved at forstå, hvordan parkeringspladserne bruges, kan Faaborg skabe løsninger, der matcher både nuværende og fremtidige behov."
     },
-    coverImage: "/images/projects/consultancy/dataoptimering-faaborg-cover.jpg",
+    coverImage: "/images/projects/consultancy/dataoptimering-faaborg-cover.webp",
     gallery: [
-      "/images/projects/consultancy/dataoptimering-faaborg-image1.jpg",
-      "/images/projects/consultancy/dataoptimering-faaborg-image121.jpg"
+      "/images/projects/consultancy/dataoptimering-faaborg-image1.webp",
+      "/images/projects/consultancy/dataoptimering-faaborg-image121.webp"
     ],
     published: true,
     contentStatus: "approved",
@@ -284,10 +284,10 @@ const projects: Project[] = [
       en: "The pilot supports flexible use: dedicated business parking during work hours and broader use later in the day.",
       da: "Løsningen skaber et dynamisk flow, der imødekommer behovene fra både hjemmeplejen og korttidsparkering og sikrer en effektiv udnyttelse af ressourcerne hele døgnet."
     },
-    coverImage: "/images/projects/consultancy/erhvervsparkering-aalborg-cover.jpg",
+    coverImage: "/images/projects/consultancy/erhvervsparkering-aalborg-cover.webp",
     gallery: [
-      "/images/projects/consultancy/erhvervsparkering-aalborg-image1.jpg",
-      "/images/projects/consultancy/erhvervsparkering-aalborg-image121.jpg"
+      "/images/projects/consultancy/erhvervsparkering-aalborg-image1.webp",
+      "/images/projects/consultancy/erhvervsparkering-aalborg-image121.webp"
     ],
     published: true,
     contentStatus: "approved",
@@ -321,10 +321,10 @@ const projects: Project[] = [
       en: "The project created detailed insight into real behaviour and a solid data basis for evaluating future initiatives.",
       da: "Projektet skabte detaljeret indsigt i reel adfærd og et solidt datagrundlag for at vurdere fremtidige tiltag."
     },
-    coverImage: "/images/corporate/parking-tablet-review.jpg",
+    coverImage: "/images/corporate/parking-tablet-review.webp",
     gallery: [
-      "/images/corporate/parking-sensor-ground.jpg",
-      "/images/corporate/insights-screen.jpg"
+      "/images/corporate/parking-sensor-ground.webp",
+      "/images/corporate/insights-screen.webp"
     ],
     published: true,
     contentStatus: "approved",

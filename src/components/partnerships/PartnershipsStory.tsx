@@ -125,7 +125,7 @@ export function PartnershipsStory({ locale }: { locale: Locale }) {
               </p>
               <div className="pp-hero__actions">
                 <Button href="#book">{da ? "Book et partnermøde" : "Book a partner meeting"}</Button>
-                <Button href={`/${locale}/products/api`} variant="text">{da ? "Se Papp API" : "See the Papp API"}</Button>
+                <Button href={`/${locale}/products/api`} variant="text">{da ? "Data i jeres eget system" : "Data in your own system"}</Button>
               </div>
             </div>
           </div>

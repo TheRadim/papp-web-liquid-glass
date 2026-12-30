@@ -22,12 +22,12 @@ const deliverables: Deliverable[] = [
     label: { en: "Data", da: "Data" },
     title: { en: "Clean, validated measurements.", da: "Rene, validerede målinger." },
     body: {
-      en: "Counts, occupancy and dwell times, checked before they leave us, as exports or a live feed into your own tools.",
-      da: "Tællinger, belægning og opholdstider, kontrolleret før de forlader os, som eksport eller live feed til jeres egne værktøjer."
+      en: "Counts, occupancy and dwell times, checked before they leave us, ready to use in your own tools.",
+      da: "Tællinger, belægning og opholdstider, kontrolleret før de forlader os, klar til brug i jeres egne værktøjer."
     },
     includes: [
       { en: "CSV and JSON exports", da: "CSV- og JSON-eksport" },
-      { en: "Live feed through the Papp API", da: "Live feed via Papp API" },
+      { en: "Connection to your own system, on request", da: "Forbindelse til jeres eget system efter aftale" },
       { en: "No Papp branding, ready for your deliverable", da: "Uden Papp-branding, klar til jeres leverance" }
     ]
   },

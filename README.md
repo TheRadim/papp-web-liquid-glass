@@ -49,6 +49,7 @@ src/
   config/            Site settings: meeting/booking, 3D city scene
   lib/               Helpers: i18n, SEO metadata, booking, validation
   styles/            Sass: tokens, Bootstrap overrides, globals, glass surfaces, refinements
+  vendor/            Trimmed Plotly build for the Insights charts (see its README)
 public/
   images/            Photos, logos, illustrations
   models/            3D models (city scene, parking sensor)
@@ -58,7 +59,9 @@ docs/                Open items before replacing the current site
 
 ### Editing content
 
-Text lives in `src/content/` as typed objects with `en` and `da` fields, e.g. projects in `src/content/projects/projects.ts`. Images are referenced by their path under `public/`.
+Text lives in `src/content/` as typed objects with `en` and `da` fields, e.g. projects in `src/content/projects/projects.ts`. Images are referenced by their path under `public/`. Save new photos as WebP, at most 1800 px wide: GitHub Pages serves them exactly as they are.
+
+Only the Bootstrap parts the site uses are loaded; add more in `src/styles/bootstrap-overrides.scss`.
 
 ### 3D city scene (Solutions page)
 

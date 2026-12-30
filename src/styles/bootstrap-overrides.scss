@@ -20,4 +20,16 @@ $container-max-widths: (
   xxl: 1220px
 );
 
-@import "bootstrap/scss/bootstrap";
+// Only the parts of Bootstrap this site uses. The full import added about
+// 210 KB of unused rules to every page. If you start using another component
+// (buttons, grid, modal...), add its partial here, in Bootstrap's own order.
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/helpers/visually-hidden";

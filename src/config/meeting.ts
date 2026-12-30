@@ -25,7 +25,7 @@ export const meetingDelivery = {
  * Real bookings through HubSpot Meetings.
  *
  * Paste the public scheduling link from HubSpot (Library > Meetings), such as
- * "https://meetings.hubspot.com/martine-winther", or set it as
+ * "https://meetings.hubspot.com/<name>", or set it as
  * NEXT_PUBLIC_HUBSPOT_MEETINGS_URL at build time. When it is set, the calendar
  * panel shows HubSpot's live availability and bookings land in the owner's
  * calendar. While it is empty the site's own request calendar is used instead.

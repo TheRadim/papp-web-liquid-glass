@@ -38,7 +38,7 @@ export const serviceTopics: ServiceTopic[] = [
       { en: "Are accessible and charging spaces used as intended?", da: "Bruges handicap- og ladepladser som tiltænkt?" }
     ],
     tools: ["sensors", "cameras", "insights"],
-    heroImage: "/images/corporate/parking-sensor-hand.jpg",
+    heroImage: "/images/corporate/parking-sensor-hand.webp",
     relatedProjectSlugs: ["sensordata-herning", "handicap-og-ladepladser-gentofte", "iot-teknologi-varde"],
     seo: {
       title: { en: "Parking counting | Papp Mobility", da: "Parkeringstælling | Papp Mobility" },
@@ -96,7 +96,7 @@ export const serviceTopics: ServiceTopic[] = [
       { en: "How busy will it be next month?", da: "Hvor travlt bliver der næste måned?" }
     ],
     tools: ["sensors", "cameras", "insights"],
-    heroImage: "/images/corporate/parking-tablet-review.jpg",
+    heroImage: "/images/corporate/parking-tablet-review.webp",
     relatedProjectSlugs: ["sensordata-herning", "parkeringsmoenstre-ishoej", "dataoptimering-faaborg"],
     seo: {
       title: { en: "Parking analysis | Papp Mobility", da: "Parkeringsanalyse | Papp Mobility" },
@@ -125,7 +125,7 @@ export const serviceTopics: ServiceTopic[] = [
       { en: "How does traffic differ between weekdays, weekends and seasons?", da: "Hvordan adskiller trafikken sig mellem hverdage, weekender og sæsoner?" }
     ],
     tools: ["cameras", "insights"],
-    heroImage: "/images/projects/cameras/kystparkering-thisted-cover.jpg",
+    heroImage: "/images/projects/cameras/kystparkering-thisted-cover.webp",
     relatedProjectSlugs: ["kystparkering-thisted", "damhustorvet-camera-monitoring"],
     seo: {
       title: { en: "Traffic analysis | Papp Mobility", da: "Trafikanalyse | Papp Mobility" },
@@ -154,7 +154,7 @@ export const serviceTopics: ServiceTopic[] = [
       { en: "Does the mix change with seasons and events?", da: "Ændrer sammensætningen sig med sæsoner og arrangementer?" }
     ],
     tools: ["cameras", "insights"],
-    heroImage: "/images/corporate/insights-screen.jpg",
+    heroImage: "/images/corporate/insights-screen.webp",
     relatedProjectSlugs: ["kystparkering-thisted", "parkeringsmoenstre-ishoej"],
     seo: {
       title: { en: "Demographic analysis | Papp Mobility", da: "Demografisk analyse | Papp Mobility" },
@@ -183,7 +183,7 @@ export const serviceTopics: ServiceTopic[] = [
       { en: "Where should the next chargers go?", da: "Hvor skal de næste ladere stå?" }
     ],
     tools: ["sensors", "cameras", "insights"],
-    heroImage: "/images/corporate/parking-ev-plug.jpg",
+    heroImage: "/images/corporate/parking-ev-plug.webp",
     relatedProjectSlugs: ["ladeindsigter-frederiksberg", "handicap-og-ladepladser-gentofte"],
     seo: {
       title: { en: "EV charging analysis | Papp Mobility", da: "Ladeanalyse | Papp Mobility" },

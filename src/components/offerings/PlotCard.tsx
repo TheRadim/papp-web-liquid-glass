@@ -15,9 +15,9 @@ export function PlotCard({ className = "", plot }: { className?: string; plot: P
     if (!plotNode) return;
 
     let cancelled = false;
-    let loadedPlotly: Awaited<typeof import("plotly.js-dist-min")>["default"] | null = null;
+    let loadedPlotly: Awaited<typeof import("@/vendor/plotly-insights.min.cjs")>["default"] | null = null;
 
-    void import("plotly.js-dist-min")
+    void import("@/vendor/plotly-insights.min.cjs")
       .then((module) => {
         loadedPlotly = module.default;
         if (cancelled) return;

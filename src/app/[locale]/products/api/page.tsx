@@ -10,8 +10,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: L
     {
       title: { en: "Papp API | Papp Mobility", da: "Papp API | Papp Mobility" },
       description: {
-        en: "Live and historical parking and traffic data from Papp cameras and sensors, delivered to your own systems through a secure API.",
-        da: "Live og historiske parkerings- og trafikdata fra Papps kameraer og sensorer, leveret til jeres egne systemer via et sikkert API."
+        en: "Need Papp data in your own system? We build custom data connections on request.",
+        da: "Har I brug for Papps data i jeres eget system? Vi bygger dataforbindelser efter behov."
       }
     },
     "/products/api"

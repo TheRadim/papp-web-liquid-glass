@@ -68,12 +68,12 @@ const testimonials: Testimonial[] = [
     contentStatus: "approved"
   },
   {
-    // Camera project. Quote to come from Brøndby; until then the card shows the logo only.
+    // Camera project. Hidden until Brøndby's quote arrives; then set published to true.
     slug: "broendby-camera-project",
     quote: { en: "", da: "" },
     organisation: "Brøndby Kommune",
     organisationLogo: "/images/partners/broendby.svg",
-    published: true,
+    published: false,
     contentStatus: "draft"
   },
   {

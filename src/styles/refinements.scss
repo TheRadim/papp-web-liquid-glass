@@ -1637,50 +1637,6 @@
   white-space: nowrap;
 }
 
-/* Papp API: the sample response card */
-.api-sample {
-  margin: 0;
-  overflow: hidden;
-  border-radius: 24px;
-  background: #0f1c27;
-  box-shadow: var(--papp-shadow);
-  color: #d8ecf7;
-}
-
-.api-sample figcaption {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.9rem 1.2rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  font-size: var(--text-small);
-}
-
-.api-sample figcaption code {
-  color: #9fd3ee;
-  overflow-wrap: anywhere;
-}
-
-.api-sample__method {
-  border-radius: 6px;
-  background: rgba(71, 178, 228, 0.2);
-  color: #7fd0f5;
-  padding: 0.1rem 0.45rem;
-  font-weight: 700;
-  font-size: var(--text-caption);
-}
-
-.api-sample pre {
-  margin: 0;
-  padding: 1.1rem 1.2rem 1.3rem;
-  font-size: var(--text-small);
-  line-height: 1.6;
-}
-
-.api-sample pre code {
-  color: inherit;
-}
-
 
 /* Insights explorer on laptops and desktops: the view buttons sit in a
    vertical list beside the chart, like the homepage iMac preview. */
@@ -1712,8 +1668,8 @@
   }
 }
 
-/* About: the team follows the page heading directly, three to a row (nine
-   people, no orphan), and the timeline gets its own heading and spacing. */
+/* About: the team follows the page heading directly, four to a row (eight
+   people, two full rows), and the timeline gets its own heading and spacing. */
 .about-hero-section {
   padding-bottom: clamp(1rem, 3vw, 2rem);
 }
@@ -1724,8 +1680,8 @@
 
 @media (min-width: 992px) {
   .about-team-layout .team-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    width: min(960px, 100%);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: min(1180px, 100%);
     margin-inline: auto;
   }
 }
@@ -1771,7 +1727,6 @@
 .partner-page,
 .api-page {
   --pp-tint: #f4f7fa;
-  --pp-field: var(--papp-hero-deep);
 }
 
 .pp-lead {
@@ -1800,467 +1755,13 @@
   font-size: var(--text-small);
 }
 
-.pp-section--soft,
 .partner-page .papp-section--soft,
 .api-page .papp-section--soft {
   background: var(--pp-tint);
 }
 
-.pp-commitments {
-  padding-block: var(--section-space-md);
-  background: var(--pp-field);
-}
-
-.pp-commitments h2,
-.pp-commitments h3 {
-  color: #fff;
-}
-
-.pp-commitments p,
-.pp-commitments li {
-  color: rgba(255, 255, 255, 0.82);
-}
-
-.pp-commitments h2 {
-  max-width: 20ch;
-  margin-bottom: clamp(2rem, 4vw, 3rem);
-}
-
-.api-reference {
-  display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  align-items: center;
-  gap: clamp(2rem, 5vw, 4.5rem);
-}
-
-.api-reference p {
-  max-width: 30rem;
-  margin: 0;
-  font-size: 1.0625rem;
-}
-
-.api-endpoints {
-  width: 100%;
-  border-collapse: collapse;
-  overflow: hidden;
-  border-radius: var(--papp-radius);
-  background: #fff;
-  font-size: var(--text-small);
-}
-
-.api-endpoints td {
-  padding: 0.95rem 1.1rem;
-  vertical-align: middle;
-}
-
-.api-endpoints tr + tr td {
-  border-top: 1px solid #e7eef3;
-}
-
-.api-endpoints td:first-child {
-  width: 1%;
-  white-space: nowrap;
-}
-
-.api-endpoints code {
-  color: var(--papp-heading);
-  font-size: var(--text-small);
-  overflow-wrap: anywhere;
-}
-
-.api-endpoints td:last-child {
-  color: var(--papp-body);
-}
-
-.api-method {
-  display: inline-block;
-  min-width: 3.4rem;
-  border-radius: 6px;
-  background: #e2f2fa;
-  color: var(--papp-blue);
-  padding: 0.15rem 0.45rem;
-  font-size: var(--text-caption);
-  font-weight: 700;
-  text-align: center;
-}
-
-.api-method--post {
-  background: #fde9e7;
-  color: #b54a42;
-}
-
-.api-uses__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
-  align-items: center;
-  gap: clamp(2rem, 4vw, 3.5rem);
-}
-
-.api-uses__list {
-  display: grid;
-  gap: 0.85rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.api-uses__list li {
-  padding-left: 1.25rem;
-  background: linear-gradient(var(--papp-blue-light), var(--papp-blue-light)) left 0.7em / 0.5rem 0.5rem no-repeat;
-  line-height: 1.55;
-}
-
-.api-uses__security {
-  border-radius: var(--papp-radius);
-  background: rgba(255, 255, 255, 0.08);
-  padding: clamp(1.25rem, 2.5vw, 2rem);
-}
-
-.api-uses__security h3 {
-  margin-bottom: 0.6rem;
-}
-
-.api-uses__security p {
-  margin: 0;
-}
-
-.pp-commitments.api-uses h2 {
-  margin-bottom: 1.5rem;
-}
-
-@media (max-width: 991.98px) {
-
-  .pp-hero__grid,
-  .pp-split,
-  .api-try__grid,
-  .pp-process,
-  .api-reference {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 767.98px) {
-
-  .pp-spectrum,
-  .pp-steps,
-  .pp-commitments__grid,
-  .api-uses__grid,
-  .api-features {
-    grid-template-columns: 1fr;
-  }
-
-
-  .api-endpoints td:last-child {
-    display: none;
-  }
-}
-
-/* Papp API: try-it explorer beside the intro, then the features in three groups. */
-.api-try__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
-  align-items: start;
-  gap: clamp(2rem, 5vw, 4.5rem);
-}
-
-.api-try__intro p {
-  max-width: 30rem;
-  font-size: 1.0625rem;
-}
-
-.api-try__facts {
-  display: grid;
-  gap: 0.6rem;
-  margin: 1.75rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.api-try__facts li {
-  display: grid;
-  gap: 0.1rem;
-  border-radius: 16px;
-  background: var(--pp-tint);
-  padding: 0.85rem 1.1rem;
-}
-
-.api-try__facts strong {
-  color: var(--papp-heading);
-}
-
-.api-try__facts span {
-  color: var(--papp-muted);
-  font-size: var(--text-small);
-}
-
-.api-explorer {
-  overflow: hidden;
-  border-radius: var(--papp-radius);
-  background: #fff;
-  box-shadow: 0 30px 70px -40px rgba(15, 28, 39, 0.45), 0 0 0 1px rgba(55, 81, 126, 0.08);
-}
-
-.api-explorer__tabs {
-  display: flex;
-  gap: 0.35rem;
-  background: #0f1c27;
-  padding: 0.75rem 0.9rem 0;
-}
-
-.api-explorer__tabs button {
-  border: 0;
-  border-radius: 10px 10px 0 0;
-  background: transparent;
-  color: rgba(216, 236, 247, 0.6);
-  padding: 0.55rem 1rem;
-  font: inherit;
-  font-size: var(--text-small);
-  font-weight: 600;
-  transition: color 160ms ease, background-color 160ms ease;
-}
-
-.api-explorer__tabs button.is-active {
-  background: #172a38;
-  color: #fff;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .api-explorer__tabs button:not(.is-active):hover {
-    color: #fff;
-  }
-}
-
-.api-explorer__code {
-  background: #172a38;
-  color: #d8ecf7;
-  padding: 1rem 1.25rem 1.1rem;
-}
-
-.api-explorer__request {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  min-width: 0;
-  font-size: var(--text-small);
-}
-
-.api-explorer__request code {
-  overflow: hidden;
-  color: #9fd3ee;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.api-explorer__status {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem 1rem;
-  margin: 0.6rem 0 0.75rem;
-  color: rgba(216, 236, 247, 0.55);
-  font-size: var(--text-caption);
-}
-
-.api-explorer__ok {
-  color: #7ee0a5;
-  font-weight: 700;
-}
-
-/* Fixed heights, so switching calls never moves the page. */
-.api-explorer pre {
-  height: 15.5rem;
-  margin: 0;
-  overflow: auto;
-  font-size: var(--text-small);
-  line-height: 1.55;
-  animation: api-response-in 220ms var(--ease-out);
-}
-
-.api-explorer pre code {
-  color: #c9dbe6;
-}
-
-.json-key { color: #8fd0f2; }
-.json-string { color: #b9e4a8; }
-.json-number { color: #ffb4a8; }
-.json-more { color: rgba(216, 236, 247, 0.45); font-style: italic; }
-
-@keyframes api-response-in {
-  from { opacity: 0; translate: 0 4px; }
-}
-
-.api-explorer__chart {
-  display: flex;
-  flex-direction: column;
-  height: 19rem;
-  padding: 1rem 1.25rem 1.1rem;
-}
-
-.api-explorer__chart > svg,
-.api-explorer__chart > .api-explorer__bars {
-  flex: 1;
-  min-height: 0;
-}
-
-.api-explorer__note {
-  margin-top: auto !important;
-}
-
-.api-explorer__readout {
-  min-height: 1.6em;
-  margin: 0 0 0.4rem;
-  color: var(--papp-heading);
-  font-size: var(--text-small);
-  font-weight: 600;
-}
-
-.api-explorer__chart svg {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.api-explorer .chart-line {
-  fill: none;
-  stroke: var(--papp-blue);
-  stroke-width: 2.5;
-  stroke-linejoin: round;
-}
-
-.api-explorer .chart-area { fill: rgba(17, 131, 186, 0.1); }
-.api-explorer .chart-capacity { stroke: var(--papp-coral); stroke-width: 1; stroke-dasharray: 4 4; }
-.api-explorer .chart-dot { fill: #fff; stroke: var(--papp-blue); stroke-width: 2.5; transition: r 120ms var(--ease-out); }
-.api-explorer .chart-label { fill: var(--papp-muted); font-size: 11px; }
-.api-explorer .chart-bar { fill: var(--papp-blue); }
-.api-explorer .chart-bar--out { fill: var(--papp-coral); }
-.api-explorer svg g { transition: opacity 120ms ease; }
-
-.api-explorer__legend {
-  display: flex;
-  gap: 1rem;
-  margin: 0.25rem 0 0;
-  color: var(--papp-muted);
-  font-size: var(--text-caption);
-}
-
-.api-explorer__legend i {
-  display: inline-block;
-  width: 0.6rem;
-  height: 0.6rem;
-  margin-right: 0.35rem;
-  border-radius: 2px;
-  background: var(--papp-blue);
-}
-
-.api-explorer__legend i.is-out { background: var(--papp-coral); }
-
-.api-explorer__bars {
-  display: grid;
-  gap: 0.55rem;
-  padding-block: 0.4rem;
-}
-
-.api-explorer__bars > div {
-  display: grid;
-  grid-template-columns: 8.5rem minmax(0, 1fr) 3.5rem;
-  align-items: center;
-  gap: 0.75rem;
-  font-size: var(--text-small);
-  transition: opacity 120ms ease;
-}
-
-.api-explorer__bars > div.is-dim { opacity: 0.45; }
-
-.api-explorer__bars i {
-  display: block;
-  height: 0.7rem;
-  border-radius: 4px;
-  background: var(--papp-blue);
-  transform-origin: left;
-  animation: api-bar-in 400ms var(--ease-out) both;
-}
-
-.api-explorer__bars strong {
-  color: var(--papp-heading);
-  text-align: right;
-}
-
-@keyframes api-bar-in {
-  from { transform: scaleX(0.2); opacity: 0; }
-}
-
-.api-explorer__note {
-  margin: 0.6rem 0 0;
-  color: var(--papp-muted);
-  font-size: var(--text-caption);
-}
-
-.api-features {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(1.5rem, 3vw, 2.5rem);
-  margin-top: clamp(3rem, 6vw, 5rem);
-}
-
-.api-features__group h3 {
-  margin-bottom: 0.25rem;
-}
-
-.api-features__intro {
-  margin-bottom: 1rem;
-  color: var(--papp-muted);
-  font-size: var(--text-small);
-}
-
-.api-feature {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 0.85rem;
-  margin-bottom: 0.75rem;
-  border-radius: 18px;
-  background: var(--pp-tint);
-  padding: 1rem 1.1rem;
-}
-
-.api-feature__icon {
-  display: inline-grid;
-  place-items: center;
-  width: 2.25rem;
-  height: 2.25rem;
-  border-radius: 10px;
-  background: #fff;
-  color: var(--papp-blue);
-}
-
-.api-feature h4 {
-  margin: 0 0 0.25rem;
-  color: var(--papp-heading);
-  font-size: 1rem;
-}
-
-.api-feature p {
-  margin: 0;
-  font-size: var(--text-small);
-  line-height: 1.55;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .api-explorer pre,
-  .api-explorer__bars i { animation: none; }
-}
-
-@media (max-width: 991.98px) {
-  .api-features { grid-template-columns: 1fr; }
-}
-
-@media (max-width: 575.98px) {
-  .api-explorer__bars > div { grid-template-columns: 6.5rem minmax(0, 1fr) 3rem; }
-}
-
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .api-feature,
-    .api-explorer,
-    .api-endpoints,
     .pp-deliver,
     .pp-who__row,
     .pp-flow li,
@@ -2709,9 +2210,105 @@
 }
 
 /* Team portraits: a taller 4:5 frame shows head and shoulders, not just the face. */
+/* Names line up across a row, however many lines the text below takes. */
+.team-card { align-content: start; }
+
+/* Long email addresses must not widen a card, or its portrait outgrows the others. */
+.team-card,
+.team-card__content {
+  grid-template-columns: minmax(0, 1fr);
+}
+.team-card__content span {
+  overflow-wrap: anywhere;
+}
 .team-card__portrait {
   aspect-ratio: 4 / 5;
 }
 .team-card__portrait img {
   object-position: 50% 20%;
+}
+
+/* Papp API: how data moves from the camera to the customer. Each step names what
+   it hands on; the last one is dashed because it is built on request. */
+.api-hero p { max-width: 40rem; }
+.api-flow-section h2 { margin-bottom: clamp(1.75rem, 4vw, 2.75rem); }
+
+.data-flow {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.data-flow__card {
+  border: 1px solid transparent;
+  border-radius: 20px;
+  background: #fff;
+  padding: 1.4rem;
+}
+
+.data-flow__card svg { color: var(--papp-blue); }
+.data-flow__card h3 { margin: 0.9rem 0 0.4rem; font-size: 1.125rem; }
+.data-flow__card p { margin: 0; font-size: var(--text-small); line-height: 1.6; }
+
+.data-flow__step--request .data-flow__card {
+  border: 1.5px dashed color-mix(in srgb, var(--papp-blue), transparent 45%);
+  background: transparent;
+}
+
+.data-flow__passes {
+  position: relative;
+  color: var(--papp-muted);
+  font-size: var(--text-caption);
+  line-height: 1.35;
+}
+
+/* The arrow: a line with a head, drawn along the direction of travel. */
+.data-flow__passes::before,
+.data-flow__passes::after { position: absolute; content: ""; }
+.data-flow__passes::before { background: var(--papp-blue-light); }
+.data-flow__passes::after {
+  width: 8px;
+  height: 8px;
+  border: solid var(--papp-blue-light);
+  border-width: 2px 2px 0 0;
+}
+
+@media (max-width: 991.98px) {
+  .data-flow__passes {
+    display: flex;
+    align-items: center;
+    height: 3.5rem;
+    padding-left: 3.25rem;
+  }
+  .data-flow__passes::before { top: 0.5rem; bottom: 0.5rem; left: 2.1rem; width: 2px; }
+  .data-flow__passes::after { bottom: 0.55rem; left: calc(2.1rem - 3px); rotate: 135deg; }
+}
+
+@media (min-width: 992px) {
+  .data-flow { grid-template-columns: repeat(3, minmax(0, 1.5fr)) minmax(0, 1fr); }
+  .data-flow__step { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.5fr); }
+  .data-flow__card { height: 100%; }
+  .data-flow__step--request { grid-template-columns: 1fr; }
+  .data-flow__passes {
+    align-self: center;
+    padding: 0 0.6rem 2.6rem;
+    text-align: center;
+    transform: translateY(-0.4rem);
+  }
+  .data-flow__passes::before { right: 0.7rem; bottom: 1.6rem; left: 0.6rem; height: 2px; }
+  .data-flow__passes::after { right: 0.7rem; bottom: calc(1.6rem - 3px); rotate: 45deg; }
+}
+
+.api-steps ol {
+  display: grid;
+  gap: 1.5rem clamp(1.5rem, 4vw, 3rem);
+  margin: clamp(1.5rem, 3vw, 2.25rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.api-steps h3 { margin-bottom: 0.35rem; font-size: 1.125rem; }
+.api-steps li p { margin: 0; }
+@media (min-width: 768px) {
+  .api-steps ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }

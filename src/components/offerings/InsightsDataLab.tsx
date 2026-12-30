@@ -9,7 +9,6 @@ import demoData from "@/content/insights/demo-data.json";
 
 type DemoRow = {
   area: string;
-  areaLabel: string;
   date: string;
   hour: number;
   dwellMin: number;
@@ -17,7 +16,6 @@ type DemoRow = {
   zipGroup: number;
   fuel: "EV" | "Hybrid" | "ICE" | "Other";
   vehicleType: string;
-  usage: string;
   manufacturer: string;
 };
 

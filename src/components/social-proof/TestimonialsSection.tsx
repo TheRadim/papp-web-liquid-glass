@@ -18,20 +18,26 @@ export function TestimonialsSection({ locale }: TestimonialsSectionProps) {
   const testimonials = getTestimonials(locale);
   const [failedLogos, setFailedLogos] = useState<Record<string, boolean>>({});
   const [active, setActive] = useState(0);
+  // Rotation waits while someone points at or tabs into a testimonial, and stops
+  // for good once they click, tap or swipe, so a quote never slides away mid-read.
+  const [stopped, setStopped] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const paused = stopped || hovered || focused;
   const touchStartX = useRef<number | null>(null);
 
   const previous = () => setActive((current) => (current - 1 + testimonials.length) % testimonials.length);
   const next = () => setActive((current) => (current + 1) % testimonials.length);
 
   useEffect(() => {
-    if (testimonials.length < 2) return;
+    if (paused || testimonials.length < 2) return;
 
     const timer = window.setInterval(() => {
       setActive((current) => (current + 1) % testimonials.length);
     }, 10000);
 
     return () => window.clearInterval(timer);
-  }, [testimonials.length]);
+  }, [paused, testimonials.length]);
 
   function handleTouchEnd(x: number) {
     if (touchStartX.current === null) return;
@@ -54,6 +60,18 @@ export function TestimonialsSection({ locale }: TestimonialsSectionProps) {
         title={locale === "da" ? "Samarbejde, der gør mobilitetsdata lettere at handle på." : "Collaboration that makes mobility data easier to act on."}
         align="center"
       />
+      <div
+        onPointerDown={() => setStopped(true)}
+        onKeyDown={(event) => {
+          if (event.key === "Enter" || event.key === " ") setStopped(true);
+        }}
+        onPointerEnter={(event) => {
+          if (event.pointerType === "mouse") setHovered(true);
+        }}
+        onPointerLeave={() => setHovered(false)}
+        onFocus={() => setFocused(true)}
+        onBlur={() => setFocused(false)}
+      >
       <div
         className="testimonial-carousel"
         onTouchStart={(event) => {
@@ -96,6 +114,7 @@ export function TestimonialsSection({ locale }: TestimonialsSectionProps) {
             aria-label={`${locale === "da" ? "Vis" : "Show"} ${testimonial.organisation}`}
           />
         ))}
+      </div>
       </div>
     </Section>
   );

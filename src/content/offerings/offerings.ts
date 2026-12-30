@@ -1,9 +1,9 @@
 import type { Locale, Offering } from "@/content/types";
 
-const sensorVisual = "/images/corporate/parking-sensor-ground.jpg";
+const sensorVisual = "/images/corporate/parking-sensor-ground.webp";
 const insightVisual = "/images/corporate/insights-laptop.webp";
-const analysisVisual = "/images/corporate/insights-meeting-city.jpg";
-const consultancyVisual = "/images/corporate/parking-consultation-charger.jpg";
+const analysisVisual = "/images/corporate/insights-meeting-city.webp";
+const consultancyVisual = "/images/corporate/parking-consultation-charger.webp";
 
 const offerings: Offering[] = [
   {
@@ -176,7 +176,7 @@ const offerings: Offering[] = [
     }
   ],
   "useCases": [],
-  "heroImage": "/images/corporate/insights-meeting-city.jpg",
+  "heroImage": "/images/corporate/insights-meeting-city.webp",
   "relatedProjectSlugs": [
     "dataoptimering-faaborg"
   ],
@@ -244,7 +244,7 @@ const offerings: Offering[] = [
     }
   ],
   "useCases": [],
-  "heroImage": "/images/corporate/parking-consultation-charger.jpg",
+  "heroImage": "/images/corporate/parking-consultation-charger.webp",
   "relatedProjectSlugs": [],
   "contentStatus": "draft",
   "seo": {

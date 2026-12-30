@@ -117,7 +117,7 @@ export const serviceTopicDetails: Record<string, ServiceTopicDetails> = {
     stats: [
       { value: { en: "6+", da: "6+" }, label: { en: "Road user types, from cars and vans to bikes and people on foot", da: "Typer trafikanter, fra biler og varebiler til cykler og fodgængere" } },
       { value: { en: "Both ways", da: "Begge veje" }, label: { en: "Every count split by direction", da: "Hver tælling fordelt på retning" } },
-      { value: { en: "0 images", da: "0 billeder" }, label: { en: "Kept after counting: only anonymous numbers leave the camera", da: "Gemt efter tællingen: kun anonyme tal forlader kameraet" } }
+      { value: { en: "GDPR", da: "GDPR" }, label: { en: "Compliant, with results shown as totals", da: "Overholdt, med resultater vist som samlede tal" } }
     ],
     signature: {
       eyebrow: { en: "What passes by", da: "Hvad kommer forbi" },
@@ -160,7 +160,7 @@ export const serviceTopicDetails: Record<string, ServiceTopicDetails> = {
       { title: { en: "Events and tourism", da: "Arrangementer og turisme" }, body: { en: "Measure how many people an event or season really brings in.", da: "Mål hvor mange mennesker et arrangement eller en sæson reelt trækker til." } }
     ],
     faq: [
-      { question: { en: "Is camera counting GDPR compliant?", da: "Er kameratælling GDPR-overholdende?" }, answer: { en: "Yes. Images are analysed on the camera itself and are not stored or sent. Only anonymous counts leave the device.", da: "Ja. Billederne analyseres i selve kameraet og bliver hverken gemt eller sendt. Kun anonyme tællinger forlader enheden." } },
+      { question: { en: "Is camera counting GDPR compliant?", da: "Er kameratælling GDPR-overholdende?" }, answer: { en: "Yes. Data is handled in line with GDPR, and the results you see are totals, never individual people or vehicles.", da: "Ja. Data behandles i overensstemmelse med GDPR, og resultaterne, I ser, er samlede tal, aldrig enkelte personer eller køretøjer." } },
       { question: { en: "How accurate are the counts?", da: "Hvor præcise er tællingerne?" }, answer: { en: "We check each installation against manual counts, so you know how reliable the numbers are for your location.", da: "Vi tjekker hver installation mod manuelle tællinger, så I ved, hvor pålidelige tallene er på jeres placering." } },
       { question: { en: "Does it need power?", da: "Kræver det strøm?" }, answer: { en: "Temporary setups, from 1 day to 3 weeks, run on battery. Permanent setups, from 3 weeks with no end date, need a grid connection, and we help you pick the spot.", da: "Midlertidige løsninger, fra 1 dag til 3 uger, kører på batteri. Permanente løsninger, fra 3 uger og uden slutdato, kræver tilslutning til elnettet, og vi hjælper jer med at vælge placeringen." } }
     ],
@@ -311,7 +311,7 @@ export const serviceTopicDetails: Record<string, ServiceTopicDetails> = {
     },
     steps: [
       { title: { en: "Choose the places", da: "Vælg stederne" }, body: { en: "Car parks, entry roads or attractions where you want to know who comes.", da: "Parkeringspladser, indfaldsveje eller attraktioner, hvor I vil vide, hvem der kommer." } },
-      { title: { en: "Measure anonymously", da: "Mål anonymt" }, body: { en: "Cameras read plates on the device, look up the vehicle type and discard the plate.", da: "Kameraerne læser nummerpladerne i enheden, slår køretøjstypen op og sletter nummerpladen." } },
+      { title: { en: "Look up the vehicle type", da: "Slå køretøjstypen op" }, body: { en: "Cameras read the number plate, and we look up the type of vehicle.", da: "Kameraerne læser nummerpladen, og vi slår køretøjstypen op." } },
       { title: { en: "Group the results", da: "Saml resultaterne" }, body: { en: "Origins and vehicle types are only ever shown for groups large enough to stay anonymous.", da: "Oprindelse og køretøjstyper vises kun for grupper, der er store nok til at forblive anonyme." } },
       { title: { en: "Use the insight", da: "Brug indsigten" }, body: { en: "Target marketing, plan charging and time services to the visitors you actually have.", da: "Målret markedsføring, planlæg opladning og tilpas tilbud til de besøgende, I faktisk har." } }
     ],
@@ -327,7 +327,7 @@ export const serviceTopicDetails: Record<string, ServiceTopicDetails> = {
       { title: { en: "Charging plans", da: "Ladeplaner" }, body: { en: "Use the local EV share to plan how many chargers are needed, and where.", da: "Brug den lokale elbilandel til at planlægge, hvor mange ladere der er brug for, og hvor." } }
     ],
     faq: [
-      { question: { en: "Is this legal under GDPR?", da: "Er det lovligt efter GDPR?" }, answer: { en: "Yes. Plates are processed on the camera, never stored, and results are only shown in groups. We help you document it for your data protection officer.", da: "Ja. Nummerplader behandles i kameraet, gemmes aldrig, og resultaterne vises kun samlet. Vi hjælper jer med at dokumentere det over for jeres databeskyttelsesrådgiver." } },
+      { question: { en: "Is this legal under GDPR?", da: "Er det lovligt efter GDPR?" }, answer: { en: "Yes. Number plates are only kept for a limited time in line with GDPR, and results are only shown in groups. We help you document it for your data protection officer.", da: "Ja. Nummerplader gemmes kun i en begrænset periode i overensstemmelse med GDPR, og resultaterne vises kun samlet. Vi hjælper jer med at dokumentere det over for jeres databeskyttelsesrådgiver." } },
       { question: { en: "How detailed can the origins be?", da: "Hvor detaljeret kan oprindelsen være?" }, answer: { en: "Down to Danish postcodes and country for foreign cars, as long as each group is large enough.", da: "Helt ned til danske postnumre og land for udenlandske biler, så længe hver gruppe er stor nok." } },
       { question: { en: "Can we combine it with parking data?", da: "Kan vi kombinere det med parkeringsdata?" }, answer: { en: "Yes, and it is often most useful that way: who parks, for how long, and when.", da: "Ja, og det er ofte mest nyttigt sådan: hvem parkerer, hvor længe og hvornår." } }
     ],
@@ -388,7 +388,7 @@ export const serviceTopicDetails: Record<string, ServiceTopicDetails> = {
     ],
     faq: [
       { question: { en: "Do we need access to the chargers themselves?", da: "Skal vi have adgang til selve laderne?" }, answer: { en: "No. Our sensors and cameras work independently of the charger brand. Charger data is a bonus when available.", da: "Nej. Vores sensorer og kameraer virker uafhængigt af laderens mærke. Laderdata er en bonus, når de er tilgængelige." } },
-      { question: { en: "How do you know if a car is electric?", da: "Hvordan ved I, om en bil er elektrisk?" }, answer: { en: "The camera looks up the vehicle type from the plate on the device, then discards the plate. Only the fuel type is kept.", da: "Kameraet slår køretøjstypen op ud fra nummerpladen i enheden og sletter derefter nummerpladen. Kun brændstoftypen gemmes." } },
+      { question: { en: "How do you know if a car is electric?", da: "Hvordan ved I, om en bil er elektrisk?" }, answer: { en: "We look up the vehicle from its number plate, which tells us the fuel type.", da: "Vi slår køretøjet op ud fra nummerpladen, og det fortæller os brændstoftypen." } },
       { question: { en: "Can you help with enforcement?", da: "Kan I hjælpe med kontrol?" }, answer: { en: "We show when and where misuse happens, so your parking control can focus on the right hours.", da: "Vi viser, hvornår og hvor misbrug sker, så jeres parkeringskontrol kan fokusere på de rigtige tidspunkter." } }
     ],
     sections: ["stats", "signature", "deliverables", "answers", "steps", "setup", "tools", "projects", "faq"]

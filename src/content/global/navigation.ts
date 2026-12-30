@@ -72,8 +72,8 @@ export const solutionGroups = [
       {
         label: { en: "Papp API", da: "Papp API" },
         description: {
-          en: "Live and historical mobility data straight into your own systems.",
-          da: "Live og historiske mobilitetsdata direkte i jeres egne systemer."
+          en: "Custom data connections, built on request.",
+          da: "Dataforbindelser, bygget efter behov."
         },
         href: localised("/products/api")
       },

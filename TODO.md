@@ -1,14 +1,14 @@
 # Needs your attention
 
-Things only you can decide or do. Claude keeps this list up to date: items get ticked off when they're done and new ones are added as they come up. Last updated: 1 Nov 2026.
+Things only you can decide or do. Claude keeps this list up to date: items get ticked off when they're done and new ones are added as they come up. Last updated: 30 Dec 2026.
 
 ## Before launch (blocking)
 
 - [ ] **Pick a host for the live site: Vercel (recommended) or Netlify.** GitHub Pages only serves static files, so the old-address redirects and a working contact form both need a real host. Say the word and Claude walks you through it.
 - [ ] **Make the contact form deliver messages.** It posts to `/api/contact`, which is only a test stub and doesn't exist on GitHub Pages, so messages go nowhere today. Options: a free [Web3Forms](https://web3forms.com) key (also used by the meeting form) or an email service on the new host.
 - [ ] **Add a Web3Forms access key for meeting requests** (`NEXT_PUBLIC_WEB3FORMS_KEY`). Without it, meeting requests open the visitor's mail app instead of sending directly. HubSpot booking works already.
-- [ ] **Move the meeting calendar to Martine or Tan.** The booking calendar (HubSpot link in `src/config/meeting.ts`) is still yours; send Claude their HubSpot meeting link.
-- [ ] **Team photos**: Tan, Martine, Maxim and Felix have new studio portraits. Martin, Alfred and Radim still use the older outdoor photos, and Sarah and Henrik have none (initials shown).
+- [ ] **Change the HubSpot booking calendar to Martine's.** Radim adds the link himself: replace the address at `hubspotMeetings` in `src/config/meeting.ts`.
+- [ ] **Team photo of Radim**: still the older outdoor photo; he will send a new one. All others are done.
 - [ ] **Confirm the meeting email address.** Requests go to `radim.theiner@papp.nu` (`src/config/meeting.ts`), while the rest of the site uses `@pappmobility.com`.
 - [ ] **Replace the privacy page placeholder** with the real privacy policy (currently says "migration placeholder").
 - [ ] **Legal review**: go through `docs/legal-review-needed.md` (privacy, camera-analytics wording, GDPR claims, partner logos, testimonials).
@@ -21,9 +21,9 @@ Things only you can decide or do. Claude keeps this list up to date: items get t
 
 ## Content to check
 
-- [ ] **Brøndby testimonial**: the card is on the homepage with the logo only. Send the quote (camera project) and confirm the logo is right.
+- [ ] **Brøndby testimonial**: hidden until the quote arrives. To show it, add the quote and set `published` to `true` in `src/content/testimonials/testimonials.ts`.
 - [ ] **Ramboll logo**: now in the Collaborations strip (third), made black from the image you sent. That image came from a clip-art site; before launch, swap in the official file from Ramboll (`public/images/partners/ramboll.png`) and confirm they're happy to be listed.
-- [ ] **Papp API page** (`/products/api`): the capabilities, the example response and "documentation shared at onboarding" are Claude's best guess. Check what the API really offers.
+- [ ] **Services**: unchanged for now. Radim is discussing internally what to show.
 - [ ] **Partnerships page** (`/partnerships`): check the wording for consultancies, retailers (ANPR) and data companies, and whether the meeting form should go to someone else.
 - [ ] **Insights page catchment map**: the municipality numbers are illustrative demo values (a site in Herning). Municipality borders: Styrelsen for Dataforsyning og Infrastruktur (DAGI); the homepage map uses Natural Earth (public domain). Add a source line if the legal review asks for it.
 
@@ -34,10 +34,13 @@ Things only you can decide or do. Claude keeps this list up to date: items get t
 
 - [ ] **Homepage first line.** "Papp Mobility / We do parking simple." doesn't say what Papp does. Consider a plain line under it, e.g. "Sensors, cameras and data that show how parking and streets are really used." (your wording).
 
+## 2027
+
+- [ ] Make a video.
+
 ## Nice to have (Claude can do these, needs your OK)
 
-- [ ] Compress images and the 12 MB sensor model so pages load faster (about 50 MB of assets are served at full size).
-- [ ] Host the 3D lighting file ourselves instead of loading it from raw.githack.com on the sensor page.
+- [ ] Host the country outlines for the Insights maps ourselves; Plotly loads them from cdn.plot.ly.
 
 ## Housekeeping
 
@@ -47,6 +50,8 @@ Things only you can decide or do. Claude keeps this list up to date: items get t
 
 ## Done
 
+- [x] 30 Dec feedback: testimonials stop moving when used, Sarah removed, new team photos with matching crops, new company timeline, Papp API page toned down to custom work with a data flow diagram.
+- [x] 30 Dec clean-up: images compressed to WebP, sensor model 11.5 → 1 MB, 3D lighting file hosted on the site, unused Bootstrap and chart code removed.
 - [x] GitHub connected; history credits only you.
 - [x] Repository cleaned up, README added.
 - [x] Redirects for all old Wix pages and projects; bare domain picks the browser language.

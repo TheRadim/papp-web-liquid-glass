@@ -15,7 +15,7 @@ const categories = [
       en: ["Maps, charts and live views", "Historical comparisons", "One place for mobility data"],
       da: ["Kort, grafer og livevisninger", "Historiske sammenligninger", "Ét sted til mobilitetsdata"]
     },
-    image: "/images/corporate/insights-screen.jpg",
+    image: "/images/corporate/insights-screen.webp",
     href: "/products/insights",
     cta: { en: "Open Insights", da: "Åbn Insights" }
   },
@@ -30,7 +30,7 @@ const categories = [
       en: ["Live occupancy signals", "Area and street measurement", "Temporary or permanent deployments"],
       da: ["Live belægningssignaler", "Måling af arealer og gader", "Midlertidige eller permanente opsætninger"]
     },
-    image: "/images/corporate/parking-sensor-ground.jpg",
+    image: "/images/corporate/parking-sensor-ground.webp",
     href: "/solutions",
     cta: { en: "Explore technology", da: "Udforsk teknologi" }
   },
@@ -45,7 +45,7 @@ const categories = [
       en: ["Understand the current situation", "Identify missing data", "Agree practical next steps"],
       da: ["Forstå den nuværende situation", "Identificér manglende data", "Aftal praktiske næste skridt"]
     },
-    image: "/images/corporate/insights-meeting-city.jpg",
+    image: "/images/corporate/insights-meeting-city.webp",
     href: "/services/consultancy",
     cta: { en: "See expertise", da: "Se ekspertise" }
   }

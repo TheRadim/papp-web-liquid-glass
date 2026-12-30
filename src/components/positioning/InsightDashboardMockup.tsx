@@ -66,10 +66,10 @@ export function InsightDashboardMockup({ locale }: { locale: Locale }) {
     <div className="insight-dashboard__tabs" role="tablist" aria-label={da ? "Datavisninger" : "Data views"}>{tabs.map(tab => <button id={`demo-tab-${tab.id}`} key={tab.id} role="tab" type="button" aria-controls="dashboard-demo-panel" aria-selected={activeId === tab.id} className={activeId === tab.id ? "is-active" : undefined} onClick={() => { setActiveId(tab.id); setUserSelected(true); }}>{tab[locale]}</button>)}</div>
     <div id="dashboard-demo-panel" role="tabpanel" aria-labelledby={`demo-tab-${activeId}`}>
       <Link className="insight-dashboard__device-link" href={`/${locale}/products/insights`} aria-label={da ? "Udforsk Papp Insights" : "Explore Papp Insights"}>
-        <div className="insight-dashboard__device"><Image className="insight-dashboard__imac" src={withBasePath("/images/analytics/free-imac-blue.svg")} alt="" width={1200} height={900} sizes="(max-width: 768px) 100vw, 1100px" unoptimized />
+        <div className="insight-dashboard__device"><Image className="insight-dashboard__imac" src={withBasePath("/images/analytics/free-imac-blue.webp")} alt="" width={1200} height={900} sizes="(max-width: 768px) 100vw, 1100px" unoptimized />
           <div className={`insight-dashboard__screen dashboard-preview dashboard-preview--${activeId}`} key={activeId}>
             <div className="dp-topbar">
-              <strong className="dp-brand"><Image src={withBasePath("/images/brand/papp-logo-round.png")} alt="" width={18} height={18} /><span>Papp Insights</span></strong>
+              <strong className="dp-brand"><Image src={withBasePath("/images/brand/papp-logo-round.webp")} alt="" width={18} height={18} /><span>Papp Insights</span></strong>
               <span className="dp-crumb">{da ? "Mobilitetsoverblik" : "Mobility overview"}</span>
             </div>
             <div className="dp-kpis">{previewKpis[activeId].map(kpi => <div className="dp-kpi" key={kpi.en}><span>{kpi[locale]}</span><strong>{kpi.value}<small>{kpi.unit[locale]}</small></strong></div>)}</div>

@@ -2,7 +2,7 @@ import nextVitals from "eslint-config-next/core-web-vitals";
 
 const eslintConfig = [
   {
-    ignores: [".next/**", "node_modules/**", "dist/**", "out/**"]
+    ignores: [".next/**", "node_modules/**", "dist/**", "out/**", "src/vendor/**"]
   },
   ...nextVitals
 ];

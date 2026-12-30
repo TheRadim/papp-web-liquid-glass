@@ -15,7 +15,7 @@ export function MobilityCityFallback({ locale, status = "idle" }: MobilityCityFa
   return (
     <div className="mobility-city__fallback">
       <Image
-        src={withBasePath("/images/hero/mobility-city-visual.png")}
+        src={withBasePath("/images/hero/mobility-city-visual.webp")}
         alt={locale === "da" ? "Miniatureby med parkering, kamera og dataoverblik" : "Miniature city with parking, camera and data overview"}
         width={1672}
         height={941}

@@ -106,8 +106,7 @@ button:not(:disabled):active,
 /* Reduced motion: keep fades that explain a change, drop movement and looping backgrounds */
 @media (prefers-reduced-motion: reduce) {
   main:has(.app-feature-page)::before,
-  .app-feature-section::before,
-  .app-promo::before {
+  .app-feature-section::before {
     animation: none;
   }
 
@@ -153,8 +152,7 @@ button:not(:disabled):active,
     .offering-feature,
     .project-card,
     .team-card,
-    .feature-story,
-    .app-promo__grid {
+    .feature-story {
       animation: settle-in linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 70%;

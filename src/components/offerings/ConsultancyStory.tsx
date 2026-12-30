@@ -66,7 +66,7 @@ export function ConsultancyStory({ locale }: { locale: Locale }) {
     <Section className="consultancy-workshop" id="consultancy-workshop">
       <div className="consultancy-workshop__grid">
         <div className="consultancy-workshop__media">
-          <Image src={withBasePath("/images/corporate/insights-meeting-city.jpg")} alt={t("Reviewing mobility data together", "Fælles gennemgang af mobilitetsdata")} width={1672} height={941} sizes="(max-width: 992px) 100vw, 46vw" />
+          <Image src={withBasePath("/images/corporate/insights-meeting-city.webp")} alt={t("Reviewing mobility data together", "Fælles gennemgang af mobilitetsdata")} width={1672} height={941} sizes="(max-width: 992px) 100vw, 46vw" />
           <div className="consultancy-included">
             <h3>{t("What’s included", "Det er inkluderet")}</h3>
             <ul>{included.map(({ icon: Icon, text }) => <li key={text}><Icon aria-hidden="true" /><span>{text}</span></li>)}</ul>
