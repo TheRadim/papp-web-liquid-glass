@@ -29,7 +29,7 @@ const flow: FlowStep[] = [
     icon: Database,
     title: { en: "Vehicle database", da: "Bildatabase" },
     body: { en: "Tells us the type of vehicle, its fuel and its brand.", da: "Fortæller os køretøjets type, drivmiddel og mærke." },
-    passes: { en: "Vehicle details", da: "Køretøjsdata" }
+    passes: { en: "Anonymised details", da: "Anonymiserede data" }
   },
   {
     icon: ChartNoAxesCombined,

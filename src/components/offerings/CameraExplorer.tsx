@@ -18,7 +18,7 @@ const content = {
       { title: "Number plates and vehicle details", body: "Einar processes number plates on the camera using Carmen® recognition. It also supports vehicle make, model, colour and category recognition." },
       { title: "Movement and direction", body: "Built-in vehicle detection supports two lanes, travel direction and speeds up to 80 km/h, helping capture movement at entrances and along urban roads." },
       { title: "Built for outdoor measurement", body: "A weatherproof aluminium housing, integrated illumination and motorised zoom support outdoor use and low-light capture. PoE+ combines power and data in one cable." },
-      { title: "GDPR compliant", body: "Our camera measurements comply with GDPR. Papp Insights shows you combined results, so you work with patterns, not people." }
+      { title: "GDPR compliant", body: "Our camera measurements comply with GDPR. The data is anonymised before it reaches Papp Insights, so you work with patterns, not people." }
     ]
   },
   da: {
@@ -29,7 +29,7 @@ const content = {
       { title: "Nummerplader og køretøjsdetaljer", body: "Einar behandler nummerplader direkte i kameraet med Carmen®-genkendelse. Kameraet understøtter også genkendelse af køretøjets mærke, model, farve og kategori." },
       { title: "Bevægelse og retning", body: "Indbygget køretøjsregistrering understøtter to vognbaner, kørselsretning og hastigheder op til 80 km/t til måling ved indkørsler og langs byveje." },
       { title: "Bygget til udendørs måling", body: "Et vejrbestandigt aluminiumshus, integreret belysning og motoriseret zoom understøtter udendørs brug og optagelser i svagt lys. PoE+ samler strøm og data i ét kabel." },
-      { title: "GDPR-overholdende", body: "Vores kameramålinger overholder GDPR. Papp Insights viser jer samlede resultater, så I arbejder med mønstre, ikke personer." }
+      { title: "GDPR-overholdende", body: "Vores kameramålinger overholder GDPR. Data anonymiseres, før de når Papp Insights, så I arbejder med mønstre, ikke personer." }
     ]
   }
 };

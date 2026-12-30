@@ -117,7 +117,7 @@ export const serviceTopicDetails: Record<string, ServiceTopicDetails> = {
     stats: [
       { value: { en: "6+", da: "6+" }, label: { en: "Road user types, from cars and vans to bikes and people on foot", da: "Typer trafikanter, fra biler og varebiler til cykler og fodgængere" } },
       { value: { en: "Both ways", da: "Begge veje" }, label: { en: "Every count split by direction", da: "Hver tælling fordelt på retning" } },
-      { value: { en: "GDPR", da: "GDPR" }, label: { en: "Compliant, with results shown as totals", da: "Overholdt, med resultater vist som samlede tal" } }
+      { value: { en: "GDPR", da: "GDPR" }, label: { en: "Compliant, with anonymised data", da: "Overholdt, med anonymiserede data" } }
     ],
     signature: {
       eyebrow: { en: "What passes by", da: "Hvad kommer forbi" },
@@ -160,7 +160,7 @@ export const serviceTopicDetails: Record<string, ServiceTopicDetails> = {
       { title: { en: "Events and tourism", da: "Arrangementer og turisme" }, body: { en: "Measure how many people an event or season really brings in.", da: "Mål hvor mange mennesker et arrangement eller en sæson reelt trækker til." } }
     ],
     faq: [
-      { question: { en: "Is camera counting GDPR compliant?", da: "Er kameratælling GDPR-overholdende?" }, answer: { en: "Yes. Data is handled in line with GDPR, and the results you see are totals, never individual people or vehicles.", da: "Ja. Data behandles i overensstemmelse med GDPR, og resultaterne, I ser, er samlede tal, aldrig enkelte personer eller køretøjer." } },
+      { question: { en: "Is camera counting GDPR compliant?", da: "Er kameratælling GDPR-overholdende?" }, answer: { en: "Yes. The data is anonymised, and the results you see are totals, never individual people or vehicles.", da: "Ja. Data anonymiseres, og resultaterne, I ser, er samlede tal, aldrig enkelte personer eller køretøjer." } },
       { question: { en: "How accurate are the counts?", da: "Hvor præcise er tællingerne?" }, answer: { en: "We check each installation against manual counts, so you know how reliable the numbers are for your location.", da: "Vi tjekker hver installation mod manuelle tællinger, så I ved, hvor pålidelige tallene er på jeres placering." } },
       { question: { en: "Does it need power?", da: "Kræver det strøm?" }, answer: { en: "Temporary setups, from 1 day to 3 weeks, run on battery. Permanent setups, from 3 weeks with no end date, need a grid connection, and we help you pick the spot.", da: "Midlertidige løsninger, fra 1 dag til 3 uger, kører på batteri. Permanente løsninger, fra 3 uger og uden slutdato, kræver tilslutning til elnettet, og vi hjælper jer med at vælge placeringen." } }
     ],

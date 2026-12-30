@@ -19,8 +19,8 @@ const tools: Record<ServiceTool, { icon: typeof Camera; name: { en: string; da: 
     icon: Camera,
     name: { en: "Cameras", da: "Kameraer" },
     body: {
-      en: "Count and classify vehicles, bikes and people over larger areas. GDPR compliant, with results shown as totals.",
-      da: "Tæller og klassificerer biler, cykler og fodgængere over større områder. GDPR-overholdende, med resultater vist som samlede tal."
+      en: "Count and classify vehicles, bikes and people over larger areas. GDPR compliant, with anonymised data.",
+      da: "Tæller og klassificerer biler, cykler og fodgængere over større områder. GDPR-overholdende, med anonymiserede data."
     },
     cta: { en: "Read more about our cameras", da: "Læs mere om vores kameraer" },
     href: "/products/cameras"
@@ -168,7 +168,7 @@ export function ServiceTopicPage({ locale, topic }: { locale: Locale; topic: Ser
           })}
         </div>
         {usesCameras ? (
-          <p className="service-topic__gdpr"><ShieldCheck aria-hidden="true" size={18} />{da ? "Alle kameramålinger er GDPR-overholdende, og resultaterne vises samlet." : "All camera measurements are GDPR compliant, and results are shown as totals."}</p>
+          <p className="service-topic__gdpr"><ShieldCheck aria-hidden="true" size={18} />{da ? "Alle kameramålinger er GDPR-overholdende, og data anonymiseres før analysen." : "All camera measurements are GDPR compliant, and data is anonymised before analysis."}</p>
         ) : null}
       </Section>
     ),
