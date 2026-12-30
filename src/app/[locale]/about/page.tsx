@@ -55,13 +55,22 @@ const timeline = [
     image: "/images/corporate/insights-screen.webp"
   },
   {
-    date: { en: "2025", da: "2025" },
+    date: { en: "2024", da: "2024" },
     title: { en: "Vehicle database integration", da: "Integration af bildatabase" },
     body: {
       en: "Vehicle type, fuel and brand become part of the data.",
       da: "Biltype, drivmiddel og mærke bliver en del af datagrundlaget."
     },
     image: "/images/about/timeline-camera.webp"
+  },
+  {
+    date: { en: "2025", da: "2025" },
+    title: { en: "Our own sensors", da: "Vores egne sensorer" },
+    body: {
+      en: "We start developing our own parking sensors, designed in-house.",
+      da: "Vi begynder at udvikle vores egne parkeringssensorer, designet af os selv."
+    },
+    image: "/images/corporate/parking-sensor-hand.webp"
   },
   {
     date: { en: "2026", da: "2026" },
@@ -73,16 +82,7 @@ const timeline = [
     image: "/images/camera/battery-solution.webp"
   },
   {
-    date: { en: "January 2027", da: "Januar 2027" },
-    title: { en: "Our own sensors", da: "Vores egne sensorer" },
-    body: {
-      en: "Parking sensors designed in-house join the portfolio.",
-      da: "Parkeringssensorer, designet af os selv, bliver en del af porteføljen."
-    },
-    image: "/images/corporate/parking-sensor-hand.webp"
-  },
-  {
-    date: { en: "Now", da: "Nu" },
+    date: { en: "2027", da: "2027" },
     title: { en: "More partners, more ways to measure", da: "Flere partnere, flere måder at måle på" },
     body: {
       en: "With partners across industries, we count parked cars by driving past, count people and explore new ways to manage traffic. It all comes together in Insights 2.0, with live data, forecasts and report writing.",
@@ -91,7 +91,7 @@ const timeline = [
     image: "/images/corporate/parking-tablet-review.webp"
   },
   {
-    date: { en: "2027", da: "2027" },
+    date: { en: "Now", da: "Nu" },
     title: { en: "Closer to you", da: "Tættere på jer" },
     body: {
       en: "We are opening new offices in Horsens, Aarhus and Copenhagen to cover more of Denmark.",
